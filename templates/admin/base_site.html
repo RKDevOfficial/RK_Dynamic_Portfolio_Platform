@@ -1,0 +1,4 @@
+{% extends "admin/base.html" %}
+{% block title %}{{ title }} | RK Portfolio Studio{% endblock %}
+{% block branding %}<div id="site-name"><a href="{% url 'admin:index' %}">RK. Portfolio Studio</a></div>{% endblock %}
+{% block extrastyle %}{{ block.super }}<style>:root{--primary:#176c68;--secondary:#123d42;--accent:#c9f9e8;--header-color:#fff;--header-branding-color:#fff;--link-fg:#17756e;--button-fg:#fff;--default-button-bg:#176c68;--default-button-hover-bg:#10524e}html[data-theme="dark"]{--link-fg:#89dccc}#header{padding:16px 30px}#site-name{font-weight:700;letter-spacing:-.04em}div.breadcrumbs{padding:12px 30px}.module h2,.module caption{font-weight:600}</style>{% endblock %}
